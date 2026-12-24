@@ -8,7 +8,7 @@ Change your app's text without a Play Store release.
 implementation("com.github.symbionix-sl:airstrings-sdk-android:v1.2.0")
 ```
 
-Free plan available · [Docs](https://docs.airstrings.com) · [Sign up](https://app.airstrings.com)
+Free plan available · [Docs](https://docs.airstrings.com) · [Compare with Firebase Remote Config](https://airstrings.com/compare/firebase-remote-config-for-translations) · [Sign up](https://app.airstrings.com/?tab=signup&utm_source=readme&utm_medium=github&utm_campaign=sdk-android)
 
 **API 26+** · **Kotlin 2.0+** · **Compose-ready**
 
